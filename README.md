@@ -33,3 +33,6 @@ Sharing defaults off. Invitation links are bearer credentials; anyone with the l
 ## Validation
 
 JavaScript syntax checks, question-bank shape and counts passed. A headless Chromium DOM smoke test exercised chapter quizzes, all chapter navigation and a 40-question exam with no page errors. Browser navigation was blocked in the sandbox, so tests used embedded scripts; actual hosted navigation, persistent browser storage and end-to-end Supabase HTTP integration remain to be tested.
+## Languages
+
+Use the Hebrew/English toggle. Both languages share question indices, answer keys, local progress and invitation reports. The original standalone animated visual lab remains in English; the interactive labs embedded in each chapter are localized.
