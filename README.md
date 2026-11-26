@@ -15,7 +15,7 @@ Open http://localhost:8000. The course runs without a backend. Progress is store
 1. The dedicated `learning-lab` Supabase project and schema already exist. Do not rerun `schema.sql` there. For a different new project, apply the schema once.
 2. Create your instructor email/password account in Supabase Authentication > Users. Disable public signups for this dedicated project. Use a strong unique password.
 3. `config.js` is already configured for learning-lab using its public publishable key. Never include a service-role or secret key.
-4. Create a GitHub repository and upload the files (or use git). In Settings > Pages, publish from the main branch root. The static site is public; student progress is not. Use HTTPS. You can alternatively serve the same files from any HTTPS static host.
+4. In Settings > Pages, publish from the main branch root. The static site is public; student progress is not. Use HTTPS. You can alternatively serve the same files from any HTTPS static host.
 5. Open `dashboard.html` on the deployed site, sign in, and create a learner invitation. Copy the generated private link immediately; it cannot be recovered from its stored hash. Send it directly to the learner. She can opt into sharing submitted answers, quiz scores, exam scores, and review statistics, or study privately. Do not publish invitation URLs.
 6. Verify with a test invitation that scores sync, an unauthenticated request cannot read the table, a different instructor cannot see your learners, and revoking/deleting an invite prevents subsequent sync. Database-role tests passed for save/load, owner isolation and revocation; anonymous table reads are denied and the security advisor returned no findings. Hosted browser/API verification remains required before real use.
 
@@ -32,8 +32,8 @@ Sharing defaults off. Invitation links are bearer credentials; anyone with the l
 - `index.html`, `course.js`, `content.js`: course, labs, quizzes, exam
 - `repetition.js`: review scheduler
 - `dashboard.html`: instructor invitation and results UI
-- `schema.sql`, `config.js`: optional Supabase integration
-- `visual-lab.html`, `cim.py`: original visual lesson and Manim source
+- `config.js`: Supabase connection (database migration already applied; schema is in the separately supplied deployment archive)
+- `visual-lab.html`: original visual lesson; Manim source is in the separately supplied archive.
 
 ## Validation
 
